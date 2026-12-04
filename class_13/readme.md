@@ -13,6 +13,7 @@
 
 1. Attendance
 2. Upcoming assignment: #8 Part 2
+3. No class Nov 27 - Thanksgiving
 
 ## Assignment #8 Part 1
 
@@ -46,6 +47,7 @@ If you use Safari, you will need to [enable web developer tools](https://develop
 Last time we found the files on our computer and dragged them into a browser window. 
 
 <img src="https://github.com/samheckle/images/blob/main/finder_drag.gif?raw=true" style="width:600px;">
+
 ### GitHub
 
 GitHub is like Google Drive for code -- we can share our code files directly AND publish them as live websites using Github Pages. 
